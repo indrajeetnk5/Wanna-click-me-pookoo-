@@ -1,0 +1,51 @@
+function yesClicked() {
+    // Clear everything except body background
+    document.body.innerHTML = ''; 
+    
+    // Create container div
+    var container = document.createElement('div');
+    container.style.paddingTop = '50px';
+    container.style.textAlign = 'center';
+    container.style.fontFamily = 'Arial, sans-serif';
+
+    // Add heading
+    var h1 = document.createElement('h1');
+    h1.style.color = 'white';
+    h1.innerText = 'You said YES 🥹💖';
+    container.appendChild(h1);
+
+    // Add GIF
+    var gif = document.createElement('img');
+    gif.src = 'https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif';
+    gif.style.width = '300px';
+    gif.style.borderRadius = '20px';
+    gif.style.margin = '20px 0';
+    container.appendChild(gif);
+
+    // Add message
+    var msg = document.createElement('div');
+    msg.className = 'message';
+    msg.innerHTML = `
+        Gauri, I don’t want something perfect.<br>
+        I don’t want something rushed.<br>
+        I just want something real… with you.<br><br>
+
+        I know things haven’t always been simple.<br>
+        Maybe we both have doubts, fears, overthinking moments.<br>
+        But what matters is — we feel something real.<br><br>
+
+        I don’t want to force forever.<br>
+        I just want to choose each other every day.<br>
+        Slowly. Gently. With understanding.<br><br>
+
+        Let’s not give up because it’s hard.<br>
+        Let’s stay because it’s worth it.<br><br>
+
+        I’m not asking for perfect love.<br>
+        I’m asking for honest love.<br>
+        And I promise to try, to understand, to grow… with you. 💕
+    `;
+    container.appendChild(msg);
+
+    document.body.appendChild(container);
+}
